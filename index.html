@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Bhuvanesh A.R — Cybersecurity & Digital Forensics</title>
+<meta name="description" content="Portfolio of Bhuvanesh A.R, BCA Cyber Forensics student in Chennai — CTF third place, SIH 2024/2025 finalist, Python & SQL certified." />
+<meta name="author" content="Bhuvanesh A.R" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Bhuvanesh A.R — Cybersecurity & Digital Forensics" />
+<meta property="og:description" content="Cyber forensics student, CTF competitor and hackathon finalist based in Chennai." />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" />
+<style>
+  :root{
+    --bg:oklch(0.16 0.018 240);
+    --fg:oklch(0.94 0.01 180);
+    --card:oklch(0.2 0.02 240);
+    --muted:oklch(0.68 0.02 200);
+    --secondary:oklch(0.26 0.03 240);
+    --border:oklch(0.3 0.03 210);
+    --terminal:oklch(0.82 0.2 150);
+    --signal:oklch(0.75 0.15 200);
+    --glow:0 0 0 1px oklch(0.82 0.2 150 / 25%), 0 0 28px -6px oklch(0.82 0.2 150 / 45%);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--fg);font-family:"Space Grotesk",system-ui,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.5}
+  .mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+  a{color:inherit}
+  .wrap{max-width:64rem;margin:0 auto;padding:0 1.25rem}
+  header{position:sticky;top:0;z-index:50;border-bottom:1px solid color-mix(in oklab,var(--border) 70%,transparent);background:color-mix(in oklab,var(--bg) 82%,transparent);backdrop-filter:blur(8px)}
+  header nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 1.25rem;max-width:64rem;margin:0 auto}
+  .brand{font-family:"JetBrains Mono",monospace;font-size:.875rem;color:var(--terminal);text-decoration:none}
+  .brand span{color:var(--muted)}
+  .navlinks{display:flex;gap:.25rem;list-style:none;font-family:"JetBrains Mono",monospace;font-size:.75rem}
+  @media(min-width:640px){.navlinks{gap:.75rem;font-size:.875rem}}
+  .navlinks a{display:inline-block;padding:.25rem .5rem;border:1px solid transparent;border-radius:.125rem;color:var(--muted);text-decoration:none;transition:color .15s}
+  .navlinks a:hover{color:var(--fg)}
+  .navlinks a.active{color:var(--terminal);border-color:color-mix(in oklab,var(--terminal) 60%,transparent)}
+  .hero{position:relative;overflow:hidden;border-bottom:1px solid color-mix(in oklab,var(--border) 70%,transparent);
+    background-image:linear-gradient(oklch(0.3 0.03 210 / 25%) 1px,transparent 1px),linear-gradient(90deg,oklch(0.3 0.03 210 / 25%) 1px,transparent 1px);
+    background-size:44px 44px}
+  .hero::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(to bottom,oklch(0.82 0.2 150 / 4%) 0 1px,transparent 1px 4px)}
+  .hero .wrap{padding-top:6rem;padding-bottom:6rem}
+  .kicker{font-family:"JetBrains Mono",monospace;font-size:.75rem;letter-spacing:.3em;color:var(--signal)}
+  h1{font-size:clamp(2.25rem,7vw,3.75rem);font-weight:700;line-height:1.05;letter-spacing:-.02em;margin-top:1.25rem}
+  .tagline{margin-top:1rem;font-family:"JetBrains Mono",monospace;color:var(--terminal);max-width:36rem}
+  .tagline::after{content:"_";animation:blink 1.1s steps(1) infinite}
+  @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+  .lead{margin-top:1.5rem;max-width:42rem;color:var(--muted)}
+  .btns{margin-top:2.25rem;display:flex;flex-wrap:wrap;gap:.75rem;font-family:"JetBrains Mono",monospace;font-size:.875rem;position:relative;z-index:1}
+  .btn{padding:.5rem 1rem;border-radius:.125rem;text-decoration:none;border:1px solid var(--border);color:var(--muted)}
+  .btn.primary{border-color:color-mix(in oklab,var(--terminal) 60%,transparent);background:color-mix(in oklab,var(--terminal) 10%,transparent);color:var(--terminal)}
+  .btn.primary:hover{box-shadow:var(--glow)}
+  section.block{padding:3.5rem 0;scroll-margin-top:5rem}
+  main#top{scroll-margin-top:5rem}
+  .label{font-family:"JetBrains Mono",monospace;font-size:.75rem;text-transform:uppercase;letter-spacing:.3em;color:var(--signal)}
+  h2{margin-top:.5rem;font-size:1.75rem;letter-spacing:-.01em}
+  .grid{display:grid;gap:1rem;margin-top:1.75rem}
+  .g2{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+  .g3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+  .g4{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+  .panel{border:1px solid color-mix(in oklab,var(--border) 80%,transparent);background:color-mix(in oklab,var(--card) 70%,transparent);border-radius:.375rem;padding:1.25rem;transition:box-shadow .2s}
+  .panel:hover{box-shadow:var(--glow)}
+  .panel h3{font-size:1rem}
+  .panel p{margin-top:.5rem;font-size:.875rem;color:var(--muted)}
+  .tval{font-size:1.25rem;font-weight:600;color:var(--terminal);margin-top:.5rem}
+  .tag{font-family:"JetBrains Mono",monospace;font-size:.625rem;text-transform:uppercase;letter-spacing:.15em;color:var(--signal);border:1px solid color-mix(in oklab,var(--signal) 40%,transparent);border-radius:.125rem;padding:.1rem .4rem;white-space:nowrap}
+  .row{display:flex;justify-content:space-between;gap:.75rem;align-items:flex-start;flex-wrap:nowrap}
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;font-family:"JetBrains Mono",monospace;font-size:.875rem;margin-top:1.75rem}
+  .chips li{border:1px solid var(--border);background:color-mix(in oklab,var(--secondary) 50%,transparent);border-radius:.125rem;padding:.375rem .75rem;color:var(--muted)}
+  dl div{display:flex;justify-content:space-between;gap:.75rem;font-family:"JetBrains Mono",monospace;font-size:.875rem;margin-top:.5rem}
+  dt{color:var(--muted)}
+  .link{font-family:"JetBrains Mono",monospace;font-size:.875rem;color:var(--terminal);word-break:break-all;text-decoration:none;display:block;margin-top:.5rem}
+  .link:hover{text-decoration:underline;text-underline-offset:4px}
+  footer{border-top:1px solid color-mix(in oklab,var(--border) 70%,transparent);padding:2rem 0;font-family:"JetBrains Mono",monospace;font-size:.75rem;color:var(--muted)}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:space-between}
+  footer .ok{color:var(--terminal)}
+</style>
+</head>
+<body>
+<header>
+  <nav>
+    <a class="brand" href="#top">bhuvanesh<span>@sec</span>:~$</a>
+    <ul class="navlinks">
+      <li><a href="#top" class="active">./root</a></li>
+      <li><a href="#about">./about</a></li>
+      <li><a href="#creds">./creds</a></li>
+      <li><a href="#contact">./contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <p class="kicker">ACCESS GRANTED — CHENNAI, TAMIL NADU</p>
+      <h1>Bhuvanesh A.R</h1>
+      <p class="tagline">cyber forensics undergrad · CTF player · hackathon finalist</p>
+      <p class="lead">I study how systems break and how the evidence of that break is recovered — from forensic artifact analysis to competitive capture-the-flag challenges and national hackathons.</p>
+      <div class="btns">
+        <a class="btn primary" href="#contact">./contact</a>
+        <a class="btn" href="#creds">./credentials</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block wrap">
+    <p class="label">// track record</p>
+    <h2>Competition log</h2>
+    <div class="grid g4">
+      <div class="panel"><p class="mono" style="font-size:.75rem;color:var(--signal)">CTF 2025</p><p class="tval">3rd place</p><p>Capture the Flag competition</p></div>
+      <div class="panel"><p class="mono" style="font-size:.75rem;color:var(--signal)">SIH 2025</p><p class="tval">Round 3</p><p>Smart India Hackathon</p></div>
+      <div class="panel"><p class="mono" style="font-size:.75rem;color:var(--signal)">SIH 2024</p><p class="tval">Round 2</p><p>Smart India Hackathon</p></div>
+      <div class="panel"><p class="mono" style="font-size:.75rem;color:var(--signal)">IOB 2025</p><p class="tval">Participant</p><p>Indian Overseas Bank hackathon</p></div>
+    </div>
+  </section>
+
+  <section class="block wrap">
+    <p class="label">// focus areas</p>
+    <h2>What I work on</h2>
+    <div class="grid g3">
+      <div class="panel"><h3 class="mono" style="color:var(--terminal);font-size:.875rem">Digital Forensics</h3><p>Studying evidence acquisition, artifact analysis and counterterrorism-oriented investigation as part of a BCA in Cyber/Computer Forensics.</p></div>
+      <div class="panel"><h3 class="mono" style="color:var(--terminal);font-size:.875rem">Offensive Practice</h3><p>Hands-on CTF play across crypto, web and OSINT categories — placed third in a 2025 competition.</p></div>
+      <div class="panel"><h3 class="mono" style="color:var(--terminal);font-size:.875rem">Automation &amp; Scripting</h3><p>Python and SQL certified through CodeChef, plus IT automation training at Crescent University.</p></div>
+    </div>
+  </section>
+
+  <section class="block wrap" id="about">
+    <p class="label">// profile</p>
+    <h2>About me</h2>
+    <div class="grid g2">
+      <div class="panel">
+        <p>I'm an undergraduate in Chennai specialising in cyber forensics and counterterrorism. Most of my practical learning happens outside the syllabus — hackathons, CTF rooms and scripting small tools to automate the boring parts of investigation work. I'm a fresher by title and actively looking for a first internship where I can put forensic and security fundamentals to real use.</p>
+        <p>Off the keyboard I'm a footballer, and the same thing pulls me to both: reading a situation fast and reacting before it closes.</p>
+      </div>
+      <div class="panel">
+        <p class="mono" style="font-size:.75rem;color:var(--signal)">// quick facts</p>
+        <dl>
+          <div><dt>location</dt><dd>Chennai, TN</dd></div>
+          <div><dt>experience</dt><dd>Fresher</dd></div>
+          <div><dt>graduating</dt><dd>2027</dd></div>
+          <div><dt>sport</dt><dd>Football</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="block wrap">
+    <p class="label">// education</p>
+    <h2>Academic record</h2>
+    <div class="grid">
+      <div class="panel">
+        <div class="row"><h3>BSA Crescent Institute of Science and Technology</h3><span class="mono" style="font-size:.75rem;color:var(--signal)">2024 – 2027</span></div>
+        <p style="color:var(--terminal)">BCA — Cyber/Computer Forensics and Counterterrorism</p>
+        <p class="mono" style="font-size:.75rem">Chennai, Tamil Nadu</p>
+      </div>
+      <div class="panel">
+        <div class="row"><h3>Alwin Memorial Public School</h3><span class="mono" style="font-size:.75rem;color:var(--signal)">2010 – 2024</span></div>
+        <p style="color:var(--terminal)">PCM</p>
+        <p class="mono" style="font-size:.75rem">Chennai, Tamil Nadu</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block wrap">
+    <p class="label">// capabilities</p>
+    <h2>Skills</h2>
+    <ul class="chips">
+      <li>Analytical thinking</li><li>Problem solving</li><li>Strategy</li><li>Leadership</li>
+      <li>Project management</li><li>Communication</li><li>Computer literacy</li><li>Bilingual</li><li>English</li>
+    </ul>
+  </section>
+
+  <section class="block wrap">
+    <p class="label">// extra curriculars</p>
+    <h2>Beyond coursework</h2>
+    <div class="grid g2">
+      <div class="panel"><h3 class="mono" style="color:var(--terminal);font-size:.875rem">Capture The Flag 2025</h3><p>Third place finish in a 2025 CTF competition.</p></div>
+      <div class="panel"><h3 class="mono" style="color:var(--terminal);font-size:.875rem">Smart India Hackathon</h3><p>Qualified to round two in 2024 and round three in 2025.</p></div>
+      <div class="panel"><h3 class="mono" style="color:var(--terminal);font-size:.875rem">IOB Hackathon 2025</h3><p>Competed in the hackathon organised by Indian Overseas Bank.</p></div>
+      <div class="panel"><h3 class="mono" style="color:var(--terminal);font-size:.875rem">Football</h3><p>Long-time player with a strong competitive match record.</p></div>
+    </div>
+  </section>
+
+  <section class="block wrap" id="creds">
+    <p class="label">// verified</p>
+    <h2>Licenses &amp; certifications</h2>
+    <div class="grid g2">
+      <div class="panel"><div class="row"><h3>The Cybersecurity Threat Landscape</h3><span class="tag">security</span></div><p>LinkedIn Learning</p><p class="mono" style="color:var(--terminal);font-size:.75rem">issued Jun 2024</p></div>
+      <div class="panel"><div class="row"><h3>Cybersecurity Awareness — Cybersecurity Terminology</h3><span class="tag">security</span></div><p>LinkedIn Learning</p><p class="mono" style="color:var(--terminal);font-size:.75rem">issued Jun 2024</p></div>
+      <div class="panel"><div class="row"><h3>Automations in IT</h3><span class="tag">automation</span></div><p>B.S. Abdur Rahman University (Crescent)</p><p class="mono" style="color:var(--terminal);font-size:.75rem">issued Aug 2024</p></div>
+      <div class="panel"><div class="row"><h3>Programming with Python</h3><span class="tag">code</span></div><p>CodeChef</p><p class="mono" style="color:var(--terminal);font-size:.75rem">issued 2025</p></div>
+      <div class="panel"><div class="row"><h3>SQL</h3><span class="tag">data</span></div><p>CodeChef</p><p class="mono" style="color:var(--terminal);font-size:.75rem">issued 2025</p></div>
+      <div class="panel"><div class="row"><h3>Mindler Internship</h3><span class="tag">program</span></div><p>Mindler</p><p class="mono" style="color:var(--terminal);font-size:.75rem">issued Oct 2023</p></div>
+    </div>
+  </section>
+
+  <section class="block wrap" id="contact">
+    <p class="label">// handshake</p>
+    <h2>Open a channel</h2>
+    <p class="lead" style="margin-top:1rem">Available for cybersecurity and forensics internships, CTF teams and hackathon squads.</p>
+    <div class="grid g2">
+      <div class="panel"><p class="mono" style="font-size:.75rem;text-transform:uppercase;letter-spacing:.15em;color:var(--signal)">email</p><a class="link" href="mailto:a.r.bhuvanesh1210@gmail.com">a.r.bhuvanesh1210@gmail.com</a></div>
+      <div class="panel"><p class="mono" style="font-size:.75rem;text-transform:uppercase;letter-spacing:.15em;color:var(--signal)">phone</p><a class="link" href="tel:+919445631112">+91 94456 31112</a></div>
+      <div class="panel"><p class="mono" style="font-size:.75rem;text-transform:uppercase;letter-spacing:.15em;color:var(--signal)">linkedin</p><a class="link" href="https://www.linkedin.com/in/bhuvanesh-a-r-a020022a0" target="_blank" rel="noreferrer">linkedin.com/in/bhuvanesh-a-r-a020022a0</a></div>
+      <div class="panel"><p class="mono" style="font-size:.75rem;text-transform:uppercase;letter-spacing:.15em;color:var(--signal)">location</p><p class="mono" style="margin-top:.5rem;color:var(--fg)">Chennai, Tamil Nadu, India</p></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>[ session closed ] — Bhuvanesh A.R · Chennai, TN</span>
+    <span class="ok">status: available for internships</span>
+  </div>
+</footer>
+
+<script>
+  const links = document.querySelectorAll('.navlinks a');
+  const ids = ['top','about','creds','contact'];
+  window.addEventListener('scroll', () => {
+    let current = 'top';
+    for (const id of ids) {
+      const el = document.getElementById(id);
+      if (el && el.getBoundingClientRect().top <= 120) current = id;
+    }
+    links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + current));
+  }, { passive: true });
+</script>
+</body>
+</html>
